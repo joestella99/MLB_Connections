@@ -7283,5 +7283,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 156,
+    "date": "2026-11-29",
+    "season": 2024,
+    "categories": [
+      {
+        "name": "500+ Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "MANNY RAMIREZ",
+          "HANK AARON",
+          "ALBERT PUJOLS",
+          "EDDIE MATHEWS"
+        ]
+      },
+      {
+        "name": "Silver Slugger Winners in 2024",
+        "difficulty": "medium",
+        "words": [
+          "SALVADOR PEREZ",
+          "JACKSON MERRILL",
+          "VLADIMIR GUERRERO JR.",
+          "JURICKSON PROFAR"
+        ]
+      },
+      {
+        "name": "Won Cy Young Award",
+        "difficulty": "hard",
+        "words": [
+          "CAM SCHLITTLER",
+          "TOM GLAVINE",
+          "PAUL SKENES",
+          "JIM PALMER"
+        ]
+      },
+      {
+        "name": "World Series MVP",
+        "difficulty": "tricky",
+        "words": [
+          "PAUL MOLITOR",
+          "GEORGE SPRINGER",
+          "RALPH TERRY",
+          "FREDDIE FREEMAN"
+        ]
+      }
+    ]
   }
 ]
