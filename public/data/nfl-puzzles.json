@@ -7054,5 +7054,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 148,
+    "date": "2026-11-30",
+    "sport": "nfl",
+    "season": 2016,
+    "categories": [
+      {
+        "name": "3,500+ Passing Yards in 2016",
+        "difficulty": "easy",
+        "words": [
+          "RUSSELL WILSON",
+          "SAM BRADFORD",
+          "DREW BREES",
+          "MATTHEW STAFFORD"
+        ]
+      },
+      {
+        "name": "1,200+ Rushing Yards in 2016",
+        "difficulty": "medium",
+        "words": [
+          "LESEAN MCCOY",
+          "EZEKIEL ELLIOTT",
+          "JAY AJAYI",
+          "DAVID JOHNSON"
+        ]
+      },
+      {
+        "name": "12+ Receiving TDs in 2016",
+        "difficulty": "hard",
+        "words": [
+          "JORDY NELSON",
+          "DAVANTE ADAMS",
+          "ANTONIO BROWN",
+          "MIKE EVANS"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2016",
+        "difficulty": "tricky",
+        "words": [
+          "CHRISTIAN KIRKSEY",
+          "ALEC OGLETREE",
+          "PAUL POSLUSZNY",
+          "PRESTON BROWN"
+        ]
+      }
+    ]
   }
 ]

@@ -7330,5 +7330,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 157,
+    "date": "2026-11-30",
+    "season": 2026,
+    "categories": [
+      {
+        "name": "500+ Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "WILLIE MAYS",
+          "MANNY RAMIREZ",
+          "MIKE SCHMIDT",
+          "HARMON KILLEBREW"
+        ]
+      },
+      {
+        "name": "Silver Slugger Winners in 2026",
+        "difficulty": "medium",
+        "words": [
+          "RANDY AROZARENA",
+          "KEVIN MCGONIGLE",
+          "MATT OLSON",
+          "ELLY DE LA CRUZ"
+        ]
+      },
+      {
+        "name": "200+ Strikeouts (Pitching) in 2026",
+        "difficulty": "hard",
+        "words": [
+          "LOGAN GILBERT",
+          "CADE CAVALLI",
+          "DYLAN CEASE",
+          "CRISTOPHER SÁNCHEZ"
+        ]
+      },
+      {
+        "name": "World Series MVP",
+        "difficulty": "tricky",
+        "words": [
+          "BROOKS ROBINSON",
+          "BOBBY RICHARDSON",
+          "RALPH TERRY",
+          "STEVE PEARCE"
+        ]
+      }
+    ]
   }
 ]
