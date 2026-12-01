@@ -7377,5 +7377,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 158,
+    "date": "2026-12-01",
+    "season": 2022,
+    "categories": [
+      {
+        "name": "1,500+ Career RBI",
+        "difficulty": "easy",
+        "words": [
+          "LOU GEHRIG",
+          "ERNIE BANKS",
+          "CARL YASTRZEMSKI",
+          "MIGUEL CABRERA"
+        ]
+      },
+      {
+        "name": "35+ Home Runs in 2022",
+        "difficulty": "medium",
+        "words": [
+          "MOOKIE BETTS",
+          "ROWDY TELLEZ",
+          "PETE ALONSO",
+          "YORDAN ALVAREZ"
+        ]
+      },
+      {
+        "name": "2,500+ Career Strikeouts (Pitchers)",
+        "difficulty": "hard",
+        "words": [
+          "JAVIER VAZQUEZ",
+          "TOM GLAVINE",
+          "RANDY JOHNSON",
+          "A.J. BURNETT"
+        ]
+      },
+      {
+        "name": "World Series MVP",
+        "difficulty": "tricky",
+        "words": [
+          "BEN ZOBRIST",
+          "ALAN TRAMMELL",
+          "WHITEY FORD",
+          "ROLLIE FINGERS"
+        ]
+      }
+    ]
   }
 ]
