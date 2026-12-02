@@ -7150,5 +7150,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 150,
+    "date": "2026-12-02",
+    "sport": "nfl",
+    "season": 2015,
+    "categories": [
+      {
+        "name": "80+ Receptions in 2015",
+        "difficulty": "easy",
+        "words": [
+          "DEMARYIUS THOMAS",
+          "BRANDIN COOKS",
+          "DANNY WOODHEAD",
+          "MICHAEL CRABTREE"
+        ]
+      },
+      {
+        "name": "8+ Rushing TDs in 2015",
+        "difficulty": "medium",
+        "words": [
+          "CAM NEWTON",
+          "DEVONTA FREEMAN",
+          "DAVID JOHNSON",
+          "TODD GURLEY"
+        ]
+      },
+      {
+        "name": "30+ Passing TDs in 2015",
+        "difficulty": "hard",
+        "words": [
+          "CARSON PALMER",
+          "MATTHEW STAFFORD",
+          "BLAKE BORTLES",
+          "TOM BRADY"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2015",
+        "difficulty": "tricky",
+        "words": [
+          "NAVORRO BOWMAN",
+          "RESHAD JONES",
+          "LAVONTE DAVID",
+          "PAUL POSLUSZNY"
+        ]
+      }
+    ]
   }
 ]

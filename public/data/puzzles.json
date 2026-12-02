@@ -7424,5 +7424,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 159,
+    "date": "2026-12-02",
+    "season": 2014,
+    "categories": [
+      {
+        "name": "400-499 Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "ADAM DUNN",
+          "WILLIE STARGELL",
+          "FRED MCGRIFF",
+          "PAUL KONERKO"
+        ]
+      },
+      {
+        "name": "300+ Career Wins (Pitchers)",
+        "difficulty": "medium",
+        "words": [
+          "TOM SEAVER",
+          "EDDIE PLANK",
+          "KID NICHOLS",
+          "RANDY JOHNSON"
+        ]
+      },
+      {
+        "name": "Won AL or NL MVP",
+        "difficulty": "hard",
+        "words": [
+          "JIMMY ROLLINS",
+          "BUSTER POSEY",
+          "JOE DIMAGGIO",
+          "ROBERTO CLEMENTE"
+        ]
+      },
+      {
+        "name": "WHIP Under 1.10 in 2014",
+        "difficulty": "tricky",
+        "words": [
+          "JULIO TEHERAN",
+          "FÉLIX HERNÁNDEZ",
+          "ADAM WAINWRIGHT",
+          "CHRIS SALE"
+        ]
+      }
+    ]
   }
 ]
