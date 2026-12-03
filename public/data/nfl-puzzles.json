@@ -7198,5 +7198,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 151,
+    "date": "2026-12-03",
+    "sport": "nfl",
+    "season": 2020,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2020",
+        "difficulty": "easy",
+        "words": [
+          "DESHAUN WATSON",
+          "KYLER MURRAY",
+          "PHILIP RIVERS",
+          "LAMAR JACKSON"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2020",
+        "difficulty": "medium",
+        "words": [
+          "TRAVIS KELCE",
+          "JUSTIN JEFFERSON",
+          "DK METCALF",
+          "STEFON DIGGS"
+        ]
+      },
+      {
+        "name": "10+ Sacks in 2020",
+        "difficulty": "hard",
+        "words": [
+          "AARON DONALD",
+          "ZA'DARIUS SMITH",
+          "T.J. WATT",
+          "ROMEO OKWARA"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2020",
+        "difficulty": "tricky",
+        "words": [
+          "JAYLON SMITH",
+          "BOBBY WAGNER",
+          "ZACH CUNNINGHAM",
+          "JOE SCHOBERT"
+        ]
+      }
+    ]
   }
 ]
