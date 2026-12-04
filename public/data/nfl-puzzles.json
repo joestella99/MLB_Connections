@@ -7246,5 +7246,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 152,
+    "date": "2026-12-04",
+    "sport": "nfl",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "1,000+ Rushing Yards in 2013",
+        "difficulty": "easy",
+        "words": [
+          "JAMAAL CHARLES",
+          "KNOWSHON MORENO",
+          "LESEAN MCCOY",
+          "MARSHAWN LYNCH"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2013",
+        "difficulty": "medium",
+        "words": [
+          "ERIC DECKER",
+          "JIMMY GRAHAM",
+          "DEMARYIUS THOMAS",
+          "ANDRE JOHNSON"
+        ]
+      },
+      {
+        "name": "12+ Receiving TDs in 2013",
+        "difficulty": "hard",
+        "words": [
+          "CALVIN JOHNSON",
+          "BRANDON MARSHALL",
+          "DEZ BRYANT",
+          "VERNON DAVIS"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2013",
+        "difficulty": "tricky",
+        "words": [
+          "CHAD GREENWAY",
+          "D'QWELL JACKSON",
+          "NAVORRO BOWMAN",
+          "STEPHEN TULLOCH"
+        ]
+      }
+    ]
   }
 ]

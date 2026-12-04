@@ -7518,5 +7518,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 161,
+    "date": "2026-12-04",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "400-499 Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "ADAM DUNN",
+          "FRED MCGRIFF",
+          "GIANCARLO STANTON",
+          "STAN MUSIAL"
+        ]
+      },
+      {
+        "name": "Gold Glove Winners in 2013",
+        "difficulty": "medium",
+        "words": [
+          "ANDRELTON SIMMONS",
+          "GERARDO PARRA",
+          "NOLAN ARENADO",
+          "CARLOS GONZÁLEZ"
+        ]
+      },
+      {
+        "name": "200+ Strikeouts (Pitching) in 2013",
+        "difficulty": "hard",
+        "words": [
+          "JUSTIN VERLANDER",
+          "COLE HAMELS",
+          "MAX SCHERZER",
+          "CLAYTON KERSHAW"
+        ]
+      },
+      {
+        "name": "All-Star in 2013",
+        "difficulty": "tricky",
+        "words": [
+          "FREDDIE FREEMAN",
+          "JEFF LOCKE",
+          "JHONNY PERALTA",
+          "CHRIS DAVIS"
+        ]
+      }
+    ]
   }
 ]
