@@ -7565,5 +7565,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 162,
+    "date": "2026-12-05",
+    "season": 2023,
+    "categories": [
+      {
+        "name": "400-499 Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "GIANCARLO STANTON",
+          "NELSON CRUZ",
+          "LOU GEHRIG",
+          "CARLOS BELTRÁN"
+        ]
+      },
+      {
+        "name": "Gold Glove Winners in 2023",
+        "difficulty": "medium",
+        "words": [
+          "GABRIEL MORENO",
+          "STEVEN KWAN",
+          "KE'BRYAN HAYES",
+          "KEVIN KIERMAIER"
+        ]
+      },
+      {
+        "name": "30+ Saves in 2023",
+        "difficulty": "hard",
+        "words": [
+          "CARLOS ESTÉVEZ",
+          "CAMILO DOVAL",
+          "JORDAN ROMANO",
+          "FÉLIX BAUTISTA"
+        ]
+      },
+      {
+        "name": "Won Rookie of the Year",
+        "difficulty": "tricky",
+        "words": [
+          "BUTCH METZGER",
+          "RAFAEL FURCAL",
+          "LUIS APARICIO",
+          "ALBERT PUJOLS"
+        ]
+      }
+    ]
   }
 ]
