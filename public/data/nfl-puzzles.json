@@ -7342,5 +7342,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 154,
+    "date": "2026-12-06",
+    "sport": "nfl",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "80+ Receptions in 2013",
+        "difficulty": "easy",
+        "words": [
+          "T.Y. HILTON",
+          "DESEAN JACKSON",
+          "CALVIN JOHNSON",
+          "JIMMY GRAHAM"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2013",
+        "difficulty": "medium",
+        "words": [
+          "BRANDON MARSHALL",
+          "ANTONIO BROWN",
+          "JORDY NELSON",
+          "VINCENT JACKSON"
+        ]
+      },
+      {
+        "name": "30+ Passing TDs in 2013",
+        "difficulty": "hard",
+        "words": [
+          "TONY ROMO",
+          "PHILIP RIVERS",
+          "PEYTON MANNING",
+          "DREW BREES"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2013",
+        "difficulty": "tricky",
+        "words": [
+          "VONTAZE BURFICT",
+          "LUKE KUECHLY",
+          "BARRY CHURCH",
+          "LAVONTE DAVID"
+        ]
+      }
+    ]
   }
 ]

@@ -7612,5 +7612,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 163,
+    "date": "2026-12-06",
+    "season": 2002,
+    "categories": [
+      {
+        "name": "500+ Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "MIKE SCHMIDT",
+          "EDDIE MATHEWS",
+          "WILLIE MAYS",
+          "EDDIE MURRAY"
+        ]
+      },
+      {
+        "name": "70+ Extra-Base Hits in 2002",
+        "difficulty": "medium",
+        "words": [
+          "JEFF KENT",
+          "BOBBY ABREU",
+          "BARRY BONDS",
+          "VLADIMIR GUERRERO"
+        ]
+      },
+      {
+        "name": "ERA Under 3.00 in 2002",
+        "difficulty": "hard",
+        "words": [
+          "PEDRO MARTÍNEZ",
+          "BARRY ZITO",
+          "GREG MADDUX",
+          "BARTOLO COLON"
+        ]
+      },
+      {
+        "name": "Won Rookie of the Year",
+        "difficulty": "tricky",
+        "words": [
+          "TODD HOLLANDSWORTH",
+          "WALT WEISS",
+          "KAZUHIRO SASAKI",
+          "ANDRE DAWSON"
+        ]
+      }
+    ]
   }
 ]
