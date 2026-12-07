@@ -7659,5 +7659,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 164,
+    "date": "2026-12-07",
+    "season": 2026,
+    "categories": [
+      {
+        "name": "1,500+ Career RBI",
+        "difficulty": "easy",
+        "words": [
+          "HAROLD BAINES",
+          "HARRY HEILMANN",
+          "REGGIE JACKSON",
+          "ADRIAN BELTRÉ"
+        ]
+      },
+      {
+        "name": "35+ Home Runs in 2026",
+        "difficulty": "medium",
+        "words": [
+          "KYLE SCHWARBER",
+          "PETE ALONSO",
+          "YORDAN ALVAREZ",
+          "BEN RICE"
+        ]
+      },
+      {
+        "name": "Won Cy Young Award",
+        "difficulty": "hard",
+        "words": [
+          "DENNY MCLAIN",
+          "BRUCE SUTTER",
+          "CHRIS SALE",
+          "BLAKE SNELL"
+        ]
+      },
+      {
+        "name": "Won Rookie of the Year",
+        "difficulty": "tricky",
+        "words": [
+          "BOB HORNER",
+          "JOSÉ FERNÁNDEZ",
+          "RONALD ACUÑA JR.",
+          "CARL MORTON"
+        ]
+      }
+    ]
   }
 ]

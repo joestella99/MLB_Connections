@@ -7390,5 +7390,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 155,
+    "date": "2026-12-07",
+    "sport": "nfl",
+    "season": 2008,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2008",
+        "difficulty": "easy",
+        "words": [
+          "PHILIP RIVERS",
+          "ELI MANNING",
+          "JAY CUTLER",
+          "MATT CASSEL"
+        ]
+      },
+      {
+        "name": "1,200+ Rushing Yards in 2008",
+        "difficulty": "medium",
+        "words": [
+          "ADRIAN PETERSON",
+          "THOMAS JONES",
+          "RYAN GRANT",
+          "DEANGELO WILLIAMS"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2008",
+        "difficulty": "hard",
+        "words": [
+          "JASON DAVID",
+          "CHARLES WOODSON",
+          "MICHAEL GRIFFIN",
+          "ANDRE' GOODMAN"
+        ]
+      },
+      {
+        "name": "15+ Sacks in 2008",
+        "difficulty": "tricky",
+        "words": [
+          "DEMARCUS WARE",
+          "JOEY PORTER",
+          "JOHN ABRAHAM",
+          "JAMES HARRISON"
+        ]
+      }
+    ]
   }
 ]
