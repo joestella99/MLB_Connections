@@ -7706,5 +7706,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 165,
+    "date": "2026-12-08",
+    "season": 2000,
+    "categories": [
+      {
+        "name": "1,500+ Career RBI",
+        "difficulty": "easy",
+        "words": [
+          "CARLOS BELTRÁN",
+          "ANDRE DAWSON",
+          "JAKE BECKLEY",
+          "CARL YASTRZEMSKI"
+        ]
+      },
+      {
+        "name": "Silver Slugger Winners in 2000",
+        "difficulty": "medium",
+        "words": [
+          "TODD HELTON",
+          "MIKE PIAZZA",
+          "JEFF KENT",
+          "FRANK THOMAS"
+        ]
+      },
+      {
+        "name": "200+ Strikeouts (Pitching) in 2000",
+        "difficulty": "hard",
+        "words": [
+          "MIKE MUSSINA",
+          "RANDY JOHNSON",
+          "KEVIN BROWN",
+          "PEDRO MARTÍNEZ"
+        ]
+      },
+      {
+        "name": "40+ Home Runs in 2000",
+        "difficulty": "tricky",
+        "words": [
+          "ALEX RODRIGUEZ",
+          "TONY BATISTA",
+          "BARRY BONDS",
+          "TROY GLAUS"
+        ]
+      }
+    ]
   }
 ]

@@ -7438,5 +7438,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 156,
+    "date": "2026-12-08",
+    "sport": "nfl",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "1,000+ Rushing Yards in 2013",
+        "difficulty": "easy",
+        "words": [
+          "KNOWSHON MORENO",
+          "LESEAN MCCOY",
+          "ALFRED MORRIS",
+          "RYAN MATHEWS"
+        ]
+      },
+      {
+        "name": "4,000+ Passing Yards in 2013",
+        "difficulty": "medium",
+        "words": [
+          "PHILIP RIVERS",
+          "CARSON PALMER",
+          "MATT RYAN",
+          "TOM BRADY"
+        ]
+      },
+      {
+        "name": "1,400+ Receiving Yards in 2013",
+        "difficulty": "hard",
+        "words": [
+          "ANDRE JOHNSON",
+          "JOSH GORDON",
+          "CALVIN JOHNSON",
+          "ANTONIO BROWN"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2013",
+        "difficulty": "tricky",
+        "words": [
+          "NAVORRO BOWMAN",
+          "VONTAZE BURFICT",
+          "PAUL POSLUSZNY",
+          "LAVONTE DAVID"
+        ]
+      }
+    ]
   }
 ]
