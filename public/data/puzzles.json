@@ -7753,5 +7753,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 166,
+    "date": "2026-12-09",
+    "season": 2005,
+    "categories": [
+      {
+        "name": "400-499 Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "DAVE WINFIELD",
+          "PAUL KONERKO",
+          "STAN MUSIAL",
+          "CHIPPER JONES"
+        ]
+      },
+      {
+        "name": "70+ Extra-Base Hits in 2005",
+        "difficulty": "medium",
+        "words": [
+          "DERREK LEE",
+          "ALFONSO SORIANO",
+          "ALEX RODRIGUEZ",
+          "ADAM DUNN"
+        ]
+      },
+      {
+        "name": "15+ Wins (Pitching) in 2005",
+        "difficulty": "hard",
+        "words": [
+          "MARK MULDER",
+          "DONTRELLE WILLIS",
+          "JOHAN SANTANA",
+          "CHRIS CARPENTER"
+        ]
+      },
+      {
+        "name": "World Series MVP",
+        "difficulty": "tricky",
+        "words": [
+          "DEREK JETER",
+          "BOB TURLEY",
+          "LEW BURDETTE",
+          "MIKE SCHMIDT"
+        ]
+      }
+    ]
   }
 ]

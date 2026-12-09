@@ -7486,5 +7486,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 157,
+    "date": "2026-12-09",
+    "sport": "nfl",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "1,000+ Receiving Yards in 2013",
+        "difficulty": "easy",
+        "words": [
+          "ERIC DECKER",
+          "HARRY DOUGLAS",
+          "PIERRE GARCON",
+          "JORDY NELSON"
+        ]
+      },
+      {
+        "name": "8+ Rushing TDs in 2013",
+        "difficulty": "medium",
+        "words": [
+          "EDDIE LACY",
+          "LESEAN MCCOY",
+          "FRED JACKSON",
+          "MATT FORTE"
+        ]
+      },
+      {
+        "name": "12+ Receiving TDs in 2013",
+        "difficulty": "hard",
+        "words": [
+          "BRANDON MARSHALL",
+          "JIMMY GRAHAM",
+          "DEZ BRYANT",
+          "VERNON DAVIS"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2013",
+        "difficulty": "tricky",
+        "words": [
+          "NAVORRO BOWMAN",
+          "D'QWELL JACKSON",
+          "KIKO ALONSO",
+          "BARRY CHURCH"
+        ]
+      }
+    ]
   }
 ]
