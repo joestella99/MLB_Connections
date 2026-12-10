@@ -7534,5 +7534,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 158,
+    "date": "2026-12-10",
+    "sport": "nfl",
+    "season": 2008,
+    "categories": [
+      {
+        "name": "1,000+ Rushing Yards in 2008",
+        "difficulty": "easy",
+        "words": [
+          "MATT FORTE",
+          "MARSHAWN LYNCH",
+          "DEANGELO WILLIAMS",
+          "FRANK GORE"
+        ]
+      },
+      {
+        "name": "4,000+ Passing Yards in 2008",
+        "difficulty": "medium",
+        "words": [
+          "AARON RODGERS",
+          "KURT WARNER",
+          "DREW BREES",
+          "PEYTON MANNING"
+        ]
+      },
+      {
+        "name": "10+ Sacks in 2008",
+        "difficulty": "hard",
+        "words": [
+          "JOHN ABRAHAM",
+          "LAMARR WOODLEY",
+          "JULIUS PEPPERS",
+          "MARIO WILLIAMS"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2008",
+        "difficulty": "tricky",
+        "words": [
+          "JAMES FARRIOR",
+          "JON BEASON",
+          "PATRICK WILLIS",
+          "LONDON FLETCHER"
+        ]
+      }
+    ]
   }
 ]

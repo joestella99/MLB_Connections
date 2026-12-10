@@ -7800,5 +7800,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 167,
+    "date": "2026-12-10",
+    "season": 2001,
+    "categories": [
+      {
+        "name": "400-499 Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "CARLOS DELGADO",
+          "PAUL KONERKO",
+          "LOU GEHRIG",
+          "DAVE KINGMAN"
+        ]
+      },
+      {
+        "name": "35+ Home Runs in 2001",
+        "difficulty": "medium",
+        "words": [
+          "TROY GLAUS",
+          "BRIAN GILES",
+          "RAFAEL PALMEIRO",
+          "SHAWN GREEN"
+        ]
+      },
+      {
+        "name": "200+ Strikeouts (Pitching) in 2001",
+        "difficulty": "hard",
+        "words": [
+          "JAVIER VAZQUEZ",
+          "CURT SCHILLING",
+          "BARTOLO COLON",
+          "RANDY JOHNSON"
+        ]
+      },
+      {
+        "name": "120+ RBI in 2001",
+        "difficulty": "tricky",
+        "words": [
+          "LANCE BERKMAN",
+          "PHIL NEVIN",
+          "LUIS GONZALEZ",
+          "JUAN GONZALEZ"
+        ]
+      }
+    ]
   }
 ]
