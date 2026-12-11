@@ -7582,5 +7582,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 159,
+    "date": "2026-12-11",
+    "sport": "nfl",
+    "season": 2023,
+    "categories": [
+      {
+        "name": "3,500+ Passing Yards in 2023",
+        "difficulty": "easy",
+        "words": [
+          "DAK PRESCOTT",
+          "TREVOR LAWRENCE",
+          "PATRICK MAHOMES",
+          "C.J. STROUD"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2023",
+        "difficulty": "medium",
+        "words": [
+          "CEEDEE LAMB",
+          "MIKE EVANS",
+          "BRANDON AIYUK",
+          "JA'MARR CHASE"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2023",
+        "difficulty": "hard",
+        "words": [
+          "JESSIE BATES III",
+          "GENO STONE",
+          "DARON BLAND",
+          "CHARVARIUS WARD"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2023",
+        "difficulty": "tricky",
+        "words": [
+          "ROBERT SPILLANE",
+          "TERREL BERNARD",
+          "FRED WARNER",
+          "LAVONTE DAVID"
+        ]
+      }
+    ]
   }
 ]

@@ -7847,5 +7847,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 168,
+    "date": "2026-12-11",
+    "season": 2024,
+    "categories": [
+      {
+        "name": "400-499 Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "ANDRE DAWSON",
+          "NELSON CRUZ",
+          "VLADIMIR GUERRERO",
+          "GIANCARLO STANTON"
+        ]
+      },
+      {
+        "name": "250-299 Career Wins (Pitchers)",
+        "difficulty": "medium",
+        "words": [
+          "CARL HUBBELL",
+          "EPPA RIXEY",
+          "BERT BLYLEVEN",
+          "GUS WEYHING"
+        ]
+      },
+      {
+        "name": "2,500+ Career Strikeouts (Pitchers)",
+        "difficulty": "hard",
+        "words": [
+          "STEVE CARLTON",
+          "MICKEY LOLICH",
+          "WARREN SPAHN",
+          "CLAYTON KERSHAW"
+        ]
+      },
+      {
+        "name": "Won Rookie of the Year",
+        "difficulty": "tricky",
+        "words": [
+          "JON MATLACK",
+          "JEROME WALTON",
+          "GIL MCDOUGALD",
+          "MICHAEL FULMER"
+        ]
+      }
+    ]
   }
 ]
