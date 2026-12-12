@@ -7630,5 +7630,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 160,
+    "date": "2026-12-12",
+    "sport": "nfl",
+    "season": 2016,
+    "categories": [
+      {
+        "name": "80+ Receptions in 2016",
+        "difficulty": "easy",
+        "words": [
+          "JORDY NELSON",
+          "JULIAN EDELMAN",
+          "ANTONIO BROWN",
+          "MICHAEL THOMAS"
+        ]
+      },
+      {
+        "name": "8+ Rushing TDs in 2016",
+        "difficulty": "medium",
+        "words": [
+          "TEVIN COLEMAN",
+          "DAVID JOHNSON",
+          "JONATHAN STEWART",
+          "JEREMY HILL"
+        ]
+      },
+      {
+        "name": "10+ Sacks in 2016",
+        "difficulty": "hard",
+        "words": [
+          "DANIELLE HUNTER",
+          "FRANK CLARK",
+          "LORENZO ALEXANDER",
+          "CAMERON WAKE"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2016",
+        "difficulty": "tricky",
+        "words": [
+          "PRESTON BROWN",
+          "ZACH BROWN",
+          "PAUL POSLUSZNY",
+          "TAHIR WHITEHEAD"
+        ]
+      }
+    ]
   }
 ]

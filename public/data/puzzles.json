@@ -7894,5 +7894,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 169,
+    "date": "2026-12-12",
+    "season": 2019,
+    "categories": [
+      {
+        "name": "1,500+ Career RBI",
+        "difficulty": "easy",
+        "words": [
+          "ALEX RODRIGUEZ",
+          "FRED MCGRIFF",
+          "REGGIE JACKSON",
+          "ALBERT PUJOLS"
+        ]
+      },
+      {
+        "name": "100+ RBI in 2019",
+        "difficulty": "medium",
+        "words": [
+          "ANTHONY RENDON",
+          "FREDDIE FREEMAN",
+          "PETE ALONSO",
+          "NOLAN ARENADO"
+        ]
+      },
+      {
+        "name": "Won AL or NL MVP",
+        "difficulty": "hard",
+        "words": [
+          "BRYCE HARPER",
+          "RICKEY HENDERSON",
+          "VIDA BLUE",
+          "JOEY VOTTO"
+        ]
+      },
+      {
+        "name": "Won Rookie of the Year",
+        "difficulty": "tricky",
+        "words": [
+          "SAL STEWART",
+          "GARY PETERS",
+          "TIM SALMON",
+          "DEVIN WILLIAMS"
+        ]
+      }
+    ]
   }
 ]
