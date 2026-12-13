@@ -7941,5 +7941,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 170,
+    "date": "2026-12-13",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "500+ Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "WILLIE MAYS",
+          "ERNIE BANKS",
+          "EDDIE MURRAY",
+          "ALEX RODRIGUEZ"
+        ]
+      },
+      {
+        "name": "Gold Glove Winners in 2013",
+        "difficulty": "medium",
+        "words": [
+          "ADAM WAINWRIGHT",
+          "ADAM JONES",
+          "R.A. DICKEY",
+          "PAUL GOLDSCHMIDT"
+        ]
+      },
+      {
+        "name": "300+ Career Saves",
+        "difficulty": "hard",
+        "words": [
+          "RICK AGUILERA",
+          "TOM HENKE",
+          "JOSE MESA",
+          "JOHN FRANCO"
+        ]
+      },
+      {
+        "name": "WHIP Under 1.10 in 2013",
+        "difficulty": "tricky",
+        "words": [
+          "JORDAN ZIMMERMANN",
+          "CLAYTON KERSHAW",
+          "MATT HARVEY",
+          "MADISON BUMGARNER"
+        ]
+      }
+    ]
   }
 ]
