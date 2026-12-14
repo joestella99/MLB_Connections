@@ -7988,5 +7988,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 171,
+    "date": "2026-12-14",
+    "season": 2020,
+    "categories": [
+      {
+        "name": "1,500+ Career RBI",
+        "difficulty": "easy",
+        "words": [
+          "CARL YASTRZEMSKI",
+          "HARRY HEILMANN",
+          "MIKE SCHMIDT",
+          "CARLOS BELTRÁN"
+        ]
+      },
+      {
+        "name": "300+ Career Wins (Pitchers)",
+        "difficulty": "medium",
+        "words": [
+          "JOHN CLARKSON",
+          "GREG MADDUX",
+          "KID NICHOLS",
+          "TOM SEAVER"
+        ]
+      },
+      {
+        "name": "OPS Over .900 in 2020",
+        "difficulty": "hard",
+        "words": [
+          "MOOKIE BETTS",
+          "DJ LEMAHIEU",
+          "WIL MYERS",
+          "FREDDIE FREEMAN"
+        ]
+      },
+      {
+        "name": "WHIP Under 1.10 in 2020",
+        "difficulty": "tricky",
+        "words": [
+          "AARON NOLA",
+          "JACOB DEGROM",
+          "DINELSON LAMET",
+          "ADAM WAINWRIGHT"
+        ]
+      }
+    ]
   }
 ]

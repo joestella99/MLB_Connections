@@ -7726,5 +7726,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 162,
+    "date": "2026-12-14",
+    "sport": "nfl",
+    "season": 2016,
+    "categories": [
+      {
+        "name": "1,000+ Rushing Yards in 2016",
+        "difficulty": "easy",
+        "words": [
+          "LEGARRETTE BLOUNT",
+          "MARK INGRAM II",
+          "FRANK GORE",
+          "LE'VEON BELL"
+        ]
+      },
+      {
+        "name": "8+ Rushing TDs in 2016",
+        "difficulty": "medium",
+        "words": [
+          "RYAN MATHEWS",
+          "DEMARCO MURRAY",
+          "LATAVIUS MURRAY",
+          "JAY AJAYI"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2016",
+        "difficulty": "hard",
+        "words": [
+          "CASEY HAYWARD",
+          "LANDON COLLINS",
+          "QUINTIN DEMPS",
+          "REGGIE NELSON"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2016",
+        "difficulty": "tricky",
+        "words": [
+          "KWON ALEXANDER",
+          "PAUL POSLUSZNY",
+          "TAHIR WHITEHEAD",
+          "CHRISTIAN KIRKSEY"
+        ]
+      }
+    ]
   }
 ]
