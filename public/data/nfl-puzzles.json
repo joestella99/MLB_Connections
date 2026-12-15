@@ -7774,5 +7774,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 163,
+    "date": "2026-12-15",
+    "sport": "nfl",
+    "season": 2012,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2012",
+        "difficulty": "easy",
+        "words": [
+          "TOM BRADY",
+          "MATT SCHAUB",
+          "CARSON PALMER",
+          "MATT RYAN"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2012",
+        "difficulty": "medium",
+        "words": [
+          "DEMARYIUS THOMAS",
+          "CALVIN JOHNSON",
+          "WES WELKER",
+          "RODDY WHITE"
+        ]
+      },
+      {
+        "name": "10+ Sacks in 2012",
+        "difficulty": "hard",
+        "words": [
+          "CLAY MATTHEWS",
+          "ANTHONY SPENCER",
+          "GREG HARDY",
+          "GENO ATKINS"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2012",
+        "difficulty": "tricky",
+        "words": [
+          "JAMES LAURINAITIS",
+          "NAVORRO BOWMAN",
+          "JEROD MAYO",
+          "JERRELL FREEMAN"
+        ]
+      }
+    ]
   }
 ]

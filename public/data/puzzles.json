@@ -8035,5 +8035,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 172,
+    "date": "2026-12-15",
+    "season": 2025,
+    "categories": [
+      {
+        "name": "500+ Career Doubles",
+        "difficulty": "easy",
+        "words": [
+          "CHARLIE GEHRINGER",
+          "LUIS GONZALEZ",
+          "HARRY HEILMANN",
+          "PETE ROSE"
+        ]
+      },
+      {
+        "name": "35+ Home Runs in 2025",
+        "difficulty": "medium",
+        "words": [
+          "BYRON BUXTON",
+          "JUNIOR CAMINERO",
+          "RAFAEL DEVERS",
+          "NICK KURTZ"
+        ]
+      },
+      {
+        "name": "200+ Strikeouts (Pitching) in 2025",
+        "difficulty": "hard",
+        "words": [
+          "CRISTOPHER SÁNCHEZ",
+          "DYLAN CEASE",
+          "CARLOS RODÓN",
+          "LOGAN WEBB"
+        ]
+      },
+      {
+        "name": "All-Star in 2025",
+        "difficulty": "tricky",
+        "words": [
+          "JASON ADAM",
+          "JACOB WILSON",
+          "BRYAN WOO",
+          "BRENDAN DONOVAN"
+        ]
+      }
+    ]
   }
 ]
