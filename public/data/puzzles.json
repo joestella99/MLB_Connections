@@ -8082,5 +8082,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 173,
+    "date": "2026-12-16",
+    "season": 2004,
+    "categories": [
+      {
+        "name": "500+ Career Doubles",
+        "difficulty": "easy",
+        "words": [
+          "IVAN RODRIGUEZ",
+          "TODD HELTON",
+          "KEN GRIFFEY JR.",
+          "DAVE WINFIELD"
+        ]
+      },
+      {
+        "name": "Silver Slugger Winners in 2004",
+        "difficulty": "medium",
+        "words": [
+          "GARY SHEFFIELD",
+          "ADRIAN BELTRÉ",
+          "MARK TEIXEIRA",
+          "MIGUEL TEJADA"
+        ]
+      },
+      {
+        "name": "15+ Wins (Pitching) in 2004",
+        "difficulty": "hard",
+        "words": [
+          "SHAWN ESTES",
+          "JAKE PEAVY",
+          "CARLOS ZAMBRANO",
+          "JOHAN SANTANA"
+        ]
+      },
+      {
+        "name": "WHIP Under 1.10 in 2004",
+        "difficulty": "tricky",
+        "words": [
+          "BEN SHEETS",
+          "RANDY JOHNSON",
+          "JASON SCHMIDT",
+          "CURT SCHILLING"
+        ]
+      }
+    ]
   }
 ]

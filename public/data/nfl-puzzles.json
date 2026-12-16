@@ -7822,5 +7822,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 164,
+    "date": "2026-12-16",
+    "sport": "nfl",
+    "season": 2008,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2008",
+        "difficulty": "easy",
+        "words": [
+          "DREW BREES",
+          "JAY CUTLER",
+          "PHILIP RIVERS",
+          "ELI MANNING"
+        ]
+      },
+      {
+        "name": "8+ Rushing TDs in 2008",
+        "difficulty": "medium",
+        "words": [
+          "PIERRE THOMAS",
+          "BRIAN WESTBROOK",
+          "LE'RON MCCLAIN",
+          "T.J. DUCKETT"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2008",
+        "difficulty": "hard",
+        "words": [
+          "JASON DAVID",
+          "DEANGELO HALL",
+          "CHARLES WOODSON",
+          "TROY POLAMALU"
+        ]
+      },
+      {
+        "name": "15+ Sacks in 2008",
+        "difficulty": "tricky",
+        "words": [
+          "JOHN ABRAHAM",
+          "JOEY PORTER",
+          "JAMES HARRISON",
+          "DEMARCUS WARE"
+        ]
+      }
+    ]
   }
 ]
