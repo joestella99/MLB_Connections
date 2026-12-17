@@ -7870,5 +7870,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 165,
+    "date": "2026-12-17",
+    "sport": "nfl",
+    "season": 2024,
+    "categories": [
+      {
+        "name": "3,500+ Passing Yards in 2024",
+        "difficulty": "easy",
+        "words": [
+          "MATTHEW STAFFORD",
+          "JAYDEN DANIELS",
+          "PATRICK MAHOMES",
+          "SAM DARNOLD"
+        ]
+      },
+      {
+        "name": "1,200+ Rushing Yards in 2024",
+        "difficulty": "medium",
+        "words": [
+          "BIJAN ROBINSON",
+          "KYREN WILLIAMS",
+          "JAHMYR GIBBS",
+          "DERRICK HENRY"
+        ]
+      },
+      {
+        "name": "10+ Sacks in 2024",
+        "difficulty": "hard",
+        "words": [
+          "ODAFE OWEH",
+          "JONATHAN GREENARD",
+          "KYLE VAN NOY",
+          "MICAH PARSONS"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2024",
+        "difficulty": "tricky",
+        "words": [
+          "DEMARIO DAVIS",
+          "BOBBY WAGNER",
+          "KEVIN BYARD",
+          "GERMAINE PRATT"
+        ]
+      }
+    ]
   }
 ]

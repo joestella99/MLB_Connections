@@ -8129,5 +8129,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 174,
+    "date": "2026-12-17",
+    "season": 2002,
+    "categories": [
+      {
+        "name": "Hall of Famers",
+        "difficulty": "easy",
+        "words": [
+          "VLADIMIR GUERRERO",
+          "SAM THOMPSON",
+          "MICKEY WELCH",
+          "JACKIE ROBINSON"
+        ]
+      },
+      {
+        "name": "250-299 Career Wins (Pitchers)",
+        "difficulty": "medium",
+        "words": [
+          "TOMMY JOHN",
+          "TONY MULLANE",
+          "JUSTIN VERLANDER",
+          "CC SABATHIA"
+        ]
+      },
+      {
+        "name": "OPS Over .900 in 2002",
+        "difficulty": "hard",
+        "words": [
+          "LARRY WALKER",
+          "JIM EDMONDS",
+          "SAMMY SOSA",
+          "ALBERT PUJOLS"
+        ]
+      },
+      {
+        "name": "120+ RBI in 2002",
+        "difficulty": "tricky",
+        "words": [
+          "MIGUEL TEJADA",
+          "GARRET ANDERSON",
+          "JASON GIAMBI",
+          "MAGGLIO ORDONEZ"
+        ]
+      }
+    ]
   }
 ]
