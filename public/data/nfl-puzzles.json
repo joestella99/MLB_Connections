@@ -7918,5 +7918,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 166,
+    "date": "2026-12-18",
+    "sport": "nfl",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "1,000+ Rushing Yards in 2013",
+        "difficulty": "easy",
+        "words": [
+          "ADRIAN PETERSON",
+          "MATT FORTE",
+          "DEMARCO MURRAY",
+          "KNOWSHON MORENO"
+        ]
+      },
+      {
+        "name": "8+ Receiving TDs in 2013",
+        "difficulty": "medium",
+        "words": [
+          "DEMARYIUS THOMAS",
+          "MARVIN JONES JR.",
+          "BRANDON MARSHALL",
+          "EDDIE ROYAL"
+        ]
+      },
+      {
+        "name": "4,500+ Passing Yards in 2013",
+        "difficulty": "hard",
+        "words": [
+          "MATTHEW STAFFORD",
+          "PEYTON MANNING",
+          "MATT RYAN",
+          "DREW BREES"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2013",
+        "difficulty": "tricky",
+        "words": [
+          "LAVONTE DAVID",
+          "KIKO ALONSO",
+          "BARRY CHURCH",
+          "D'QWELL JACKSON"
+        ]
+      }
+    ]
   }
 ]

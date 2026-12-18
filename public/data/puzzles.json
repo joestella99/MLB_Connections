@@ -8176,5 +8176,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 175,
+    "date": "2026-12-18",
+    "season": 2024,
+    "categories": [
+      {
+        "name": "500+ Career Doubles",
+        "difficulty": "easy",
+        "words": [
+          "AL OLIVER",
+          "IVAN RODRIGUEZ",
+          "CAL RIPKEN JR.",
+          "DEREK JETER"
+        ]
+      },
+      {
+        "name": "Silver Slugger Winners in 2024",
+        "difficulty": "medium",
+        "words": [
+          "SHOHEI OHTANI",
+          "JACKSON MERRILL",
+          "JUAN SOTO",
+          "JOSÉ RAMÍREZ"
+        ]
+      },
+      {
+        "name": "OPS Over .900 in 2024",
+        "difficulty": "hard",
+        "words": [
+          "MARCELL OZUNA",
+          "AARON JUDGE",
+          "BOBBY WITT JR.",
+          "BRENT ROOKER"
+        ]
+      },
+      {
+        "name": "Won Rookie of the Year",
+        "difficulty": "tricky",
+        "words": [
+          "ALBIE PEARSON",
+          "TODD WORRELL",
+          "GUNNAR HENDERSON",
+          "JOHNNY BENCH"
+        ]
+      }
+    ]
   }
 ]
