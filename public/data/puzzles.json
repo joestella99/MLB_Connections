@@ -8223,5 +8223,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 176,
+    "date": "2026-12-19",
+    "season": 2016,
+    "categories": [
+      {
+        "name": "Hall of Famers",
+        "difficulty": "easy",
+        "words": [
+          "BILLY HAMILTON",
+          "JOE CRONIN",
+          "GEORGE DAVIS",
+          "LARRY MACPHAIL"
+        ]
+      },
+      {
+        "name": "40+ Doubles in 2016",
+        "difficulty": "medium",
+        "words": [
+          "JEAN SEGURA",
+          "JASON KIPNIS",
+          "CARLOS GONZÁLEZ",
+          "DAVID ORTIZ"
+        ]
+      },
+      {
+        "name": "Won Cy Young Award",
+        "difficulty": "hard",
+        "words": [
+          "JIM PALMER",
+          "DAVID PRICE",
+          "DAVID CONE",
+          "MIKE MCCORMICK"
+        ]
+      },
+      {
+        "name": "All-Star in 2016",
+        "difficulty": "tricky",
+        "words": [
+          "DELLIN BETANCES",
+          "ADDISON RUSSELL",
+          "ADAM DUVALL",
+          "WILSON RAMOS"
+        ]
+      }
+    ]
   }
 ]
