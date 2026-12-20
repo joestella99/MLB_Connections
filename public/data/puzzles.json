@@ -8270,5 +8270,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 177,
+    "date": "2026-12-20",
+    "season": 2026,
+    "categories": [
+      {
+        "name": "400-499 Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "CHIPPER JONES",
+          "WILLIE STARGELL",
+          "ADRIAN BELTRÉ",
+          "GIANCARLO STANTON"
+        ]
+      },
+      {
+        "name": "70+ Extra-Base Hits in 2026",
+        "difficulty": "medium",
+        "words": [
+          "RAFAEL DEVERS",
+          "PETE CROW-ARMSTRONG",
+          "CORBIN CARROLL",
+          "YORDAN ALVAREZ"
+        ]
+      },
+      {
+        "name": "30+ Saves in 2026",
+        "difficulty": "hard",
+        "words": [
+          "DAVID BEDNAR",
+          "AROLDIS CHAPMAN",
+          "BRYAN BAKER",
+          "JACOB LATZ"
+        ]
+      },
+      {
+        "name": "Won Rookie of the Year",
+        "difficulty": "tricky",
+        "words": [
+          "WIL MYERS",
+          "DON NEWCOMBE",
+          "CHRIS SABO",
+          "JULIO RODRÍGUEZ"
+        ]
+      }
+    ]
   }
 ]

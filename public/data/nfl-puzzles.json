@@ -8014,5 +8014,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 168,
+    "date": "2026-12-20",
+    "sport": "nfl",
+    "season": 2020,
+    "categories": [
+      {
+        "name": "3,500+ Passing Yards in 2020",
+        "difficulty": "easy",
+        "words": [
+          "PHILIP RIVERS",
+          "RUSSELL WILSON",
+          "MATT RYAN",
+          "JOSH ALLEN"
+        ]
+      },
+      {
+        "name": "8+ Rushing TDs in 2020",
+        "difficulty": "medium",
+        "words": [
+          "NICK CHUBB",
+          "CAM NEWTON",
+          "D'ANDRE SWIFT",
+          "DERRICK HENRY"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2020",
+        "difficulty": "hard",
+        "words": [
+          "XAVIEN HOWARD",
+          "TYRANN MATHIEU",
+          "JUSTIN SIMMONS",
+          "HARRISON SMITH"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2020",
+        "difficulty": "tricky",
+        "words": [
+          "SHAQUILLE LEONARD",
+          "JAYLON SMITH",
+          "BLAKE MARTINEZ",
+          "ROQUAN SMITH"
+        ]
+      }
+    ]
   }
 ]
