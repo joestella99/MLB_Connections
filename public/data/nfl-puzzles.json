@@ -8062,5 +8062,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 169,
+    "date": "2026-12-21",
+    "sport": "nfl",
+    "season": 2005,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2005",
+        "difficulty": "easy",
+        "words": [
+          "DREW BLEDSOE",
+          "JAKE DELHOMME",
+          "MATT HASSELBECK",
+          "TOM BRADY"
+        ]
+      },
+      {
+        "name": "1,200+ Rushing Yards in 2005",
+        "difficulty": "medium",
+        "words": [
+          "RUDI JOHNSON",
+          "CLINTON PORTIS",
+          "EDGERRIN JAMES",
+          "SHAUN ALEXANDER"
+        ]
+      },
+      {
+        "name": "1,400+ Receiving Yards in 2005",
+        "difficulty": "hard",
+        "words": [
+          "STEVE SMITH SR.",
+          "CHAD JOHNSON",
+          "SANTANA MOSS",
+          "ANQUAN BOLDIN"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2005",
+        "difficulty": "tricky",
+        "words": [
+          "KEITH BULLUCK",
+          "LONDON FLETCHER",
+          "ZACH THOMAS",
+          "ANDRA DAVIS"
+        ]
+      }
+    ]
   }
 ]

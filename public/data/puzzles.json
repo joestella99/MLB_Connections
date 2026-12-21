@@ -8317,5 +8317,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 178,
+    "date": "2026-12-21",
+    "season": 2025,
+    "categories": [
+      {
+        "name": "Hall of Famers",
+        "difficulty": "easy",
+        "words": [
+          "BABE RUTH",
+          "SAM CRAWFORD",
+          "RUBE FOSTER",
+          "WHITEY FORD"
+        ]
+      },
+      {
+        "name": "40+ Doubles in 2025",
+        "difficulty": "medium",
+        "words": [
+          "BO BICHETTE",
+          "BRENT ROOKER",
+          "JARREN DURAN",
+          "MATT OLSON"
+        ]
+      },
+      {
+        "name": "Won Cy Young Award",
+        "difficulty": "hard",
+        "words": [
+          "GREG MADDUX",
+          "DOUG DRABEK",
+          "MAX SCHERZER",
+          "FERNANDO VALENZUELA"
+        ]
+      },
+      {
+        "name": "All-Star in 2025",
+        "difficulty": "tricky",
+        "words": [
+          "JAMES WOOD",
+          "BRENDAN DONOVAN",
+          "WILL SMITH",
+          "KYLE TUCKER"
+        ]
+      }
+    ]
   }
 ]
