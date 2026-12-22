@@ -8110,5 +8110,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 170,
+    "date": "2026-12-22",
+    "sport": "nfl",
+    "season": 2018,
+    "categories": [
+      {
+        "name": "80+ Receptions in 2018",
+        "difficulty": "easy",
+        "words": [
+          "ALVIN KAMARA",
+          "SAQUON BARKLEY",
+          "ADAM THIELEN",
+          "CHRISTIAN MCCAFFREY"
+        ]
+      },
+      {
+        "name": "8+ Rushing TDs in 2018",
+        "difficulty": "medium",
+        "words": [
+          "MARLON MACK",
+          "MELVIN GORDON III",
+          "PHILLIP LINDSAY",
+          "JOE MIXON"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2018",
+        "difficulty": "hard",
+        "words": [
+          "KYLE FULLER",
+          "ALEC OGLETREE",
+          "SHAWN WILLIAMS",
+          "EDDIE JACKSON"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2018",
+        "difficulty": "tricky",
+        "words": [
+          "SHAQUILLE LEONARD",
+          "ANTHONY HITCHENS",
+          "BLAKE MARTINEZ",
+          "TELVIN SMITH"
+        ]
+      }
+    ]
   }
 ]

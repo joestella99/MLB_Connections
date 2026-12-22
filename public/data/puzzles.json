@@ -8364,5 +8364,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 179,
+    "date": "2026-12-22",
+    "season": 2012,
+    "categories": [
+      {
+        "name": "500+ Career Doubles",
+        "difficulty": "easy",
+        "words": [
+          "CAL RIPKEN JR.",
+          "DAVE PARKER",
+          "PAUL MOLITOR",
+          "ALEX RODRIGUEZ"
+        ]
+      },
+      {
+        "name": "300+ Career Wins (Pitchers)",
+        "difficulty": "medium",
+        "words": [
+          "TOM GLAVINE",
+          "EDDIE PLANK",
+          "TIM KEEFE",
+          "CY YOUNG"
+        ]
+      },
+      {
+        "name": "OPS Over .900 in 2012",
+        "difficulty": "hard",
+        "words": [
+          "ANDREW MCCUTCHEN",
+          "ARAMIS RAMIREZ",
+          "ADRIAN BELTRÉ",
+          "MIKE TROUT"
+        ]
+      },
+      {
+        "name": "40+ Home Runs in 2012",
+        "difficulty": "tricky",
+        "words": [
+          "JOSH HAMILTON",
+          "RYAN BRAUN",
+          "EDWIN ENCARNACIÓN",
+          "CURTIS GRANDERSON"
+        ]
+      }
+    ]
   }
 ]
