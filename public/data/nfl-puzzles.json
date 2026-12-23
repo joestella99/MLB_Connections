@@ -8158,5 +8158,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 171,
+    "date": "2026-12-23",
+    "sport": "nfl",
+    "season": 2024,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2024",
+        "difficulty": "easy",
+        "words": [
+          "JOSH ALLEN",
+          "JUSTIN HERBERT",
+          "JOE BURROW",
+          "KYLER MURRAY"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2024",
+        "difficulty": "medium",
+        "words": [
+          "BRIAN THOMAS JR.",
+          "DRAKE LONDON",
+          "AMON-RA ST. BROWN",
+          "JUSTIN JEFFERSON"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2024",
+        "difficulty": "hard",
+        "words": [
+          "XAVIER MCKINNEY",
+          "DEREK STINGLEY JR.",
+          "DONTE JACKSON",
+          "AMANI HOOKER"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2024",
+        "difficulty": "tricky",
+        "words": [
+          "BUDDA BAKER",
+          "ZACK BAUN",
+          "DAIYAN HENLEY",
+          "JACK CAMPBELL"
+        ]
+      }
+    ]
   }
 ]

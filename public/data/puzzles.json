@@ -8411,5 +8411,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 180,
+    "date": "2026-12-23",
+    "season": 2025,
+    "categories": [
+      {
+        "name": "500+ Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "TED WILLIAMS",
+          "FRANK ROBINSON",
+          "ALBERT PUJOLS",
+          "MIGUEL CABRERA"
+        ]
+      },
+      {
+        "name": "100+ RBI in 2025",
+        "difficulty": "medium",
+        "words": [
+          "GERALDO PERDOMO",
+          "KYLE SCHWARBER",
+          "JUAN SOTO",
+          "JUNIOR CAMINERO"
+        ]
+      },
+      {
+        "name": "OPS Over .900 in 2025",
+        "difficulty": "hard",
+        "words": [
+          "GEORGE SPRINGER",
+          "SHOHEI OHTANI",
+          "AARON JUDGE",
+          "CAL RALEIGH"
+        ]
+      },
+      {
+        "name": "World Series MVP",
+        "difficulty": "tricky",
+        "words": [
+          "JOSE RIJO",
+          "MICKEY LOLICH",
+          "DAVID FREESE",
+          "BOB GIBSON"
+        ]
+      }
+    ]
   }
 ]
