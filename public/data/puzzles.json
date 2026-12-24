@@ -8458,5 +8458,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 181,
+    "date": "2026-12-24",
+    "season": 2021,
+    "categories": [
+      {
+        "name": "Hall of Famers",
+        "difficulty": "easy",
+        "words": [
+          "JIM O'ROURKE",
+          "SAM RICE",
+          "NESTOR CHYLAK",
+          "PETE HILL"
+        ]
+      },
+      {
+        "name": "35+ Home Runs in 2021",
+        "difficulty": "medium",
+        "words": [
+          "BRANDON LOWE",
+          "FERNANDO TATIS JR.",
+          "ADAM DUVALL",
+          "KYLE SEAGER"
+        ]
+      },
+      {
+        "name": "15+ Wins (Pitching) in 2021",
+        "difficulty": "hard",
+        "words": [
+          "JULIO URÍAS",
+          "ADAM WAINWRIGHT",
+          "WALKER BUEHLER",
+          "GERRIT COLE"
+        ]
+      },
+      {
+        "name": "All-Star in 2021",
+        "difficulty": "tricky",
+        "words": [
+          "JAKE CRONENWORTH",
+          "KRIS BRYANT",
+          "KYLE GIBSON",
+          "CHRIS BASSITT"
+        ]
+      }
+    ]
   }
 ]

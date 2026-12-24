@@ -8206,5 +8206,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 172,
+    "date": "2026-12-24",
+    "sport": "nfl",
+    "season": 2012,
+    "categories": [
+      {
+        "name": "1,000+ Receiving Yards in 2012",
+        "difficulty": "easy",
+        "words": [
+          "A.J. GREEN",
+          "JULIO JONES",
+          "REGGIE WAYNE",
+          "DEZ BRYANT"
+        ]
+      },
+      {
+        "name": "4,000+ Passing Yards in 2012",
+        "difficulty": "medium",
+        "words": [
+          "PEYTON MANNING",
+          "AARON RODGERS",
+          "TOM BRADY",
+          "ANDREW LUCK"
+        ]
+      },
+      {
+        "name": "12+ Rushing TDs in 2012",
+        "difficulty": "hard",
+        "words": [
+          "ADRIAN PETERSON",
+          "STEVAN RIDLEY",
+          "ALFRED MORRIS",
+          "ARIAN FOSTER"
+        ]
+      },
+      {
+        "name": "15+ Sacks in 2012",
+        "difficulty": "tricky",
+        "words": [
+          "CAMERON WAKE",
+          "VON MILLER",
+          "J.J. WATT",
+          "ALDON SMITH"
+        ]
+      }
+    ]
   }
 ]
