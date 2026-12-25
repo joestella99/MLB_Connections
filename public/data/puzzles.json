@@ -8505,5 +8505,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 182,
+    "date": "2026-12-25",
+    "season": 2018,
+    "categories": [
+      {
+        "name": "1,500+ Career RBI",
+        "difficulty": "easy",
+        "words": [
+          "RAFAEL PALMEIRO",
+          "TONY PEREZ",
+          "TY COBB",
+          "CHIPPER JONES"
+        ]
+      },
+      {
+        "name": "Gold Glove Winners in 2018",
+        "difficulty": "medium",
+        "words": [
+          "YADIER MOLINA",
+          "COREY DICKERSON",
+          "NICK MARKAKIS",
+          "IAN KINSLER"
+        ]
+      },
+      {
+        "name": "200+ Strikeouts (Pitching) in 2018",
+        "difficulty": "hard",
+        "words": [
+          "GERRIT COLE",
+          "CHARLIE MORTON",
+          "BLAKE SNELL",
+          "COREY KLUBER"
+        ]
+      },
+      {
+        "name": "WHIP Under 1.10 in 2018",
+        "difficulty": "tricky",
+        "words": [
+          "JUSTIN VERLANDER",
+          "TREVOR BAUER",
+          "MILES MIKOLAS",
+          "MIKE FOLTYNEWICZ"
+        ]
+      }
+    ]
   }
 ]

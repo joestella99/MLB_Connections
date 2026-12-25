@@ -8254,5 +8254,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 173,
+    "date": "2026-12-25",
+    "sport": "nfl",
+    "season": 2015,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2015",
+        "difficulty": "easy",
+        "words": [
+          "ELI MANNING",
+          "BLAKE BORTLES",
+          "BEN ROETHLISBERGER",
+          "RYAN FITZPATRICK"
+        ]
+      },
+      {
+        "name": "8+ Receiving TDs in 2015",
+        "difficulty": "medium",
+        "words": [
+          "DOUG BALDWIN",
+          "LARRY FITZGERALD",
+          "RUEBEN RANDLE",
+          "ALLEN HURNS"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2015",
+        "difficulty": "hard",
+        "words": [
+          "TRUMAINE JOHNSON",
+          "RESHAD JONES",
+          "MARCUS PETERS",
+          "REGGIE NELSON"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2015",
+        "difficulty": "tricky",
+        "words": [
+          "LAVONTE DAVID",
+          "PAUL POSLUSZNY",
+          "NAVORRO BOWMAN",
+          "D'QWELL JACKSON"
+        ]
+      }
+    ]
   }
 ]
