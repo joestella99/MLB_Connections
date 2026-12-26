@@ -8302,5 +8302,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 174,
+    "date": "2026-12-26",
+    "sport": "nfl",
+    "season": 2005,
+    "categories": [
+      {
+        "name": "80+ Receptions in 2005",
+        "difficulty": "easy",
+        "words": [
+          "STEVE SMITH SR.",
+          "CHRIS CHAMBERS",
+          "ERIC MOULDS",
+          "ANQUAN BOLDIN"
+        ]
+      },
+      {
+        "name": "1,200+ Rushing Yards in 2005",
+        "difficulty": "medium",
+        "words": [
+          "THOMAS JONES",
+          "WILLIS MCGAHEE",
+          "CLINTON PORTIS",
+          "TIKI BARBER"
+        ]
+      },
+      {
+        "name": "10+ Sacks in 2005",
+        "difficulty": "hard",
+        "words": [
+          "ADEWALE OGUNLEYE",
+          "ROBERT MATHIS",
+          "ROD COLEMAN",
+          "JULIUS PEPPERS"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2005",
+        "difficulty": "tricky",
+        "words": [
+          "LONDON FLETCHER",
+          "ZACH THOMAS",
+          "NICK BARNETT",
+          "ANDRA DAVIS"
+        ]
+      }
+    ]
   }
 ]

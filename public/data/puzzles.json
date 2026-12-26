@@ -8552,5 +8552,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 183,
+    "date": "2026-12-26",
+    "season": 2000,
+    "categories": [
+      {
+        "name": "500+ Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "MANNY RAMIREZ",
+          "MICKEY MANTLE",
+          "MEL OTT",
+          "MARK MCGWIRE"
+        ]
+      },
+      {
+        "name": "300+ Career Wins (Pitchers)",
+        "difficulty": "medium",
+        "words": [
+          "CHRISTY MATHEWSON",
+          "ROGER CLEMENS",
+          "JOHN CLARKSON",
+          "NOLAN RYAN JR."
+        ]
+      },
+      {
+        "name": "ERA Under 3.00 in 2000",
+        "difficulty": "hard",
+        "words": [
+          "PEDRO MARTÍNEZ",
+          "JEFF D'AMICO",
+          "KEVIN BROWN",
+          "RANDY JOHNSON"
+        ]
+      },
+      {
+        "name": "World Series MVP",
+        "difficulty": "tricky",
+        "words": [
+          "DONN CLENDENON",
+          "JACK MORRIS",
+          "BRET SABERHAGEN",
+          "JOHNNY PODRES"
+        ]
+      }
+    ]
   }
 ]
