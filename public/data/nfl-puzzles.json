@@ -8350,5 +8350,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 175,
+    "date": "2026-12-27",
+    "sport": "nfl",
+    "season": 2012,
+    "categories": [
+      {
+        "name": "80+ Receptions in 2012",
+        "difficulty": "easy",
+        "words": [
+          "DEMARYIUS THOMAS",
+          "A.J. GREEN",
+          "VICTOR CRUZ",
+          "BRANDON MARSHALL"
+        ]
+      },
+      {
+        "name": "100+ Total Tackles in 2012",
+        "difficulty": "medium",
+        "words": [
+          "DARYL WASHINGTON",
+          "HARRISON SMITH",
+          "QUINTIN MIKELL",
+          "PAUL POSLUSZNY"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2012",
+        "difficulty": "hard",
+        "words": [
+          "DEVIN MCCOURTY",
+          "PATRICK PETERSON",
+          "TIM JENNINGS",
+          "CASEY HAYWARD"
+        ]
+      },
+      {
+        "name": "15+ Sacks in 2012",
+        "difficulty": "tricky",
+        "words": [
+          "VON MILLER",
+          "CAMERON WAKE",
+          "J.J. WATT",
+          "ALDON SMITH"
+        ]
+      }
+    ]
   }
 ]

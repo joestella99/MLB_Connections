@@ -8599,5 +8599,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 184,
+    "date": "2026-12-27",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "Hall of Famers",
+        "difficulty": "easy",
+        "words": [
+          "CHIPPER JONES",
+          "DICK WILLIAMS",
+          "NAP LAJOIE",
+          "FRANK GRANT"
+        ]
+      },
+      {
+        "name": "Gold Glove Winners in 2013",
+        "difficulty": "medium",
+        "words": [
+          "CARLOS GÓMEZ",
+          "ANDRELTON SIMMONS",
+          "YADIER MOLINA",
+          "DUSTIN PEDROIA"
+        ]
+      },
+      {
+        "name": "Won AL or NL MVP",
+        "difficulty": "hard",
+        "words": [
+          "JASON GIAMBI",
+          "JOSÉ ABREU",
+          "SPUD CHANDLER",
+          "CHRISTIAN YELICH"
+        ]
+      },
+      {
+        "name": "Won Rookie of the Year",
+        "difficulty": "tricky",
+        "words": [
+          "BOBBY CROSBY",
+          "ALBERT PUJOLS",
+          "GREGG OLSON",
+          "CRAIG KIMBREL"
+        ]
+      }
+    ]
   }
 ]
