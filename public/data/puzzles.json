@@ -8646,5 +8646,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 185,
+    "date": "2026-12-28",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "500+ Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "GARY SHEFFIELD",
+          "HARMON KILLEBREW",
+          "BABE RUTH",
+          "FRANK ROBINSON"
+        ]
+      },
+      {
+        "name": "Silver Slugger Winners in 2013",
+        "difficulty": "medium",
+        "words": [
+          "JAY BRUCE",
+          "IAN DESMOND",
+          "JOE MAUER",
+          "MICHAEL CUDDYER"
+        ]
+      },
+      {
+        "name": "15+ Wins (Pitching) in 2013",
+        "difficulty": "hard",
+        "words": [
+          "ADAM WAINWRIGHT",
+          "KRIS MEDLEN",
+          "JON LESTER",
+          "CLAYTON KERSHAW"
+        ]
+      },
+      {
+        "name": "WHIP Under 1.10 in 2013",
+        "difficulty": "tricky",
+        "words": [
+          "HISASHI IWAKUMA",
+          "CLIFF LEE",
+          "JORDAN ZIMMERMANN",
+          "JOSÉ FERNÁNDEZ"
+        ]
+      }
+    ]
   }
 ]

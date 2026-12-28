@@ -8398,5 +8398,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 176,
+    "date": "2026-12-28",
+    "sport": "nfl",
+    "season": 2025,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2025",
+        "difficulty": "easy",
+        "words": [
+          "AARON RODGERS",
+          "DRAKE MAYE",
+          "BO NIX",
+          "JACOBY BRISSETT"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2025",
+        "difficulty": "medium",
+        "words": [
+          "JA'MARR CHASE",
+          "TREY MCBRIDE",
+          "ZAY FLOWERS",
+          "AMON-RA ST. BROWN"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2025",
+        "difficulty": "hard",
+        "words": [
+          "XAVIER WATTS",
+          "NAHSHON WRIGHT",
+          "ANTONIO JOHNSON",
+          "DEVIN LLOYD"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2025",
+        "difficulty": "tricky",
+        "words": [
+          "BOBBY OKEREKE",
+          "DEVIN WHITE",
+          "JORDYN BROOKS",
+          "JACK CAMPBELL"
+        ]
+      }
+    ]
   }
 ]
