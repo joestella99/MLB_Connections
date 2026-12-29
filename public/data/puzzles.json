@@ -8693,5 +8693,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 186,
+    "date": "2026-12-29",
+    "season": 2009,
+    "categories": [
+      {
+        "name": "Hall of Famers",
+        "difficulty": "easy",
+        "words": [
+          "ROY CAMPANELLA",
+          "KEN GRIFFEY JR.",
+          "JOE MCGINNITY",
+          "BILLY HAMILTON"
+        ]
+      },
+      {
+        "name": "70+ Extra-Base Hits in 2009",
+        "difficulty": "medium",
+        "words": [
+          "MICHAEL CUDDYER",
+          "AARON HILL",
+          "MARK REYNOLDS",
+          "KENDRYS MORALES"
+        ]
+      },
+      {
+        "name": "200+ Strikeouts (Pitching) in 2009",
+        "difficulty": "hard",
+        "words": [
+          "TIM LINCECUM",
+          "ROY HALLADAY",
+          "DAN HAREN",
+          "ADAM WAINWRIGHT"
+        ]
+      },
+      {
+        "name": "World Series MVP",
+        "difficulty": "tricky",
+        "words": [
+          "FREDDIE FREEMAN",
+          "SCOTT BROSIUS",
+          "SANDY KOUFAX",
+          "GENE TENACE"
+        ]
+      }
+    ]
   }
 ]

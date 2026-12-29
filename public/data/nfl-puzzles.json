@@ -8446,5 +8446,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 177,
+    "date": "2026-12-29",
+    "sport": "nfl",
+    "season": 2020,
+    "categories": [
+      {
+        "name": "3,500+ Passing Yards in 2020",
+        "difficulty": "easy",
+        "words": [
+          "TOM BRADY",
+          "JOSH ALLEN",
+          "MATT RYAN",
+          "KIRK COUSINS"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2020",
+        "difficulty": "medium",
+        "words": [
+          "DEANDRE HOPKINS",
+          "TRAVIS KELCE",
+          "STEFON DIGGS",
+          "DK METCALF"
+        ]
+      },
+      {
+        "name": "10+ Sacks in 2020",
+        "difficulty": "hard",
+        "words": [
+          "LEONARD FLOYD",
+          "TREY HENDRICKSON",
+          "ROMEO OKWARA",
+          "STEPHON TUITT"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2020",
+        "difficulty": "tricky",
+        "words": [
+          "ROQUAN SMITH",
+          "BLAKE MARTINEZ",
+          "NEVILLE HEWITT",
+          "DEVIN WHITE"
+        ]
+      }
+    ]
   }
 ]
