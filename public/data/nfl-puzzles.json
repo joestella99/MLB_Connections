@@ -8494,5 +8494,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 178,
+    "date": "2026-12-30",
+    "sport": "nfl",
+    "season": 2021,
+    "categories": [
+      {
+        "name": "3,500+ Passing Yards in 2021",
+        "difficulty": "easy",
+        "words": [
+          "CARSON WENTZ",
+          "RYAN TANNEHILL",
+          "MATTHEW STAFFORD",
+          "JOE BURROW"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2021",
+        "difficulty": "medium",
+        "words": [
+          "TYREEK HILL",
+          "COOPER KUPP",
+          "JA'MARR CHASE",
+          "STEFON DIGGS"
+        ]
+      },
+      {
+        "name": "10+ Sacks in 2021",
+        "difficulty": "hard",
+        "words": [
+          "JOEY BOSA",
+          "HAASON REDDICK",
+          "AARON DONALD",
+          "T.J. WATT"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2021",
+        "difficulty": "tricky",
+        "words": [
+          "ERIC KENDRICKS",
+          "T.J. EDWARDS",
+          "DENZEL PERRYMAN",
+          "DEION JONES"
+        ]
+      }
+    ]
   }
 ]

@@ -8740,5 +8740,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 187,
+    "date": "2026-12-30",
+    "season": 2014,
+    "categories": [
+      {
+        "name": "400-499 Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "FRED MCGRIFF",
+          "NELSON CRUZ",
+          "ADAM DUNN",
+          "JEFF BAGWELL"
+        ]
+      },
+      {
+        "name": "40+ Doubles in 2014",
+        "difficulty": "medium",
+        "words": [
+          "JOSE ALTUVE",
+          "IAN KINSLER",
+          "ADRIÁN GONZÁLEZ",
+          "TREVOR PLOUFFE"
+        ]
+      },
+      {
+        "name": "30+ Saves in 2014",
+        "difficulty": "hard",
+        "words": [
+          "ZACK BRITTON",
+          "JOE NATHAN",
+          "ADDISON REED",
+          "DAVID ROBERTSON"
+        ]
+      },
+      {
+        "name": "WHIP Under 1.10 in 2014",
+        "difficulty": "tricky",
+        "words": [
+          "JORDAN ZIMMERMANN",
+          "MADISON BUMGARNER",
+          "GARRETT RICHARDS",
+          "JOHNNY CUETO"
+        ]
+      }
+    ]
   }
 ]
