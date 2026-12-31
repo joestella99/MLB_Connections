@@ -8542,5 +8542,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 179,
+    "date": "2026-12-31",
+    "sport": "nfl",
+    "season": 2017,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2017",
+        "difficulty": "easy",
+        "words": [
+          "ALEX SMITH",
+          "ANDY DALTON",
+          "TOM BRADY",
+          "RUSSELL WILSON"
+        ]
+      },
+      {
+        "name": "8+ Rushing TDs in 2017",
+        "difficulty": "medium",
+        "words": [
+          "MARK INGRAM II",
+          "JORDAN HOWARD",
+          "MELVIN GORDON III",
+          "ALVIN KAMARA"
+        ]
+      },
+      {
+        "name": "5+ Interceptions in 2017",
+        "difficulty": "hard",
+        "words": [
+          "DARIUS SLAY",
+          "KEVIN BYARD",
+          "HARRISON SMITH",
+          "ANTOINE BETHEA"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2017",
+        "difficulty": "tricky",
+        "words": [
+          "DEION JONES",
+          "JOE SCHOBERT",
+          "BOBBY WAGNER",
+          "CHRISTIAN KIRKSEY"
+        ]
+      }
+    ]
   }
 ]

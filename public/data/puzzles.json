@@ -8787,5 +8787,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 188,
+    "date": "2026-12-31",
+    "season": 2001,
+    "categories": [
+      {
+        "name": "500+ Career Doubles",
+        "difficulty": "easy",
+        "words": [
+          "GEORGE BRETT",
+          "DAVE PARKER",
+          "ROBINSON CANÓ",
+          "NAP LAJOIE"
+        ]
+      },
+      {
+        "name": "70+ Extra-Base Hits in 2001",
+        "difficulty": "medium",
+        "words": [
+          "SAMMY SOSA",
+          "JOSÉ CRUZ JR.",
+          "SHAWN GREEN",
+          "BARRY BONDS"
+        ]
+      },
+      {
+        "name": "200+ Strikeouts (Pitching) in 2001",
+        "difficulty": "hard",
+        "words": [
+          "ROGER CLEMENS",
+          "JAVIER VAZQUEZ",
+          "KERRY WOOD",
+          "MIKE MUSSINA"
+        ]
+      },
+      {
+        "name": "All-Star in 2001",
+        "difficulty": "tricky",
+        "words": [
+          "JORGE POSADA",
+          "TROY GLAUS",
+          "MIKE CAMERON",
+          "CURT SCHILLING"
+        ]
+      }
+    ]
   }
 ]
