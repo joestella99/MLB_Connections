@@ -8590,5 +8590,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 180,
+    "date": "2027-01-01",
+    "sport": "nfl",
+    "season": 2013,
+    "categories": [
+      {
+        "name": "1,000+ Rushing Yards in 2013",
+        "difficulty": "easy",
+        "words": [
+          "FRANK GORE",
+          "DEMARCO MURRAY",
+          "JAMAAL CHARLES",
+          "MATT FORTE"
+        ]
+      },
+      {
+        "name": "8+ Receiving TDs in 2013",
+        "difficulty": "medium",
+        "words": [
+          "ANTONIO BROWN",
+          "BRANDON MARSHALL",
+          "CALVIN JOHNSON",
+          "MARVIN JONES JR."
+        ]
+      },
+      {
+        "name": "30+ Passing TDs in 2013",
+        "difficulty": "hard",
+        "words": [
+          "TONY ROMO",
+          "ANDY DALTON",
+          "PHILIP RIVERS",
+          "PEYTON MANNING"
+        ]
+      },
+      {
+        "name": "130+ Total Tackles in 2013",
+        "difficulty": "tricky",
+        "words": [
+          "LAVONTE DAVID",
+          "CHAD GREENWAY",
+          "STEPHEN TULLOCH",
+          "VONTAZE BURFICT"
+        ]
+      }
+    ]
   }
 ]

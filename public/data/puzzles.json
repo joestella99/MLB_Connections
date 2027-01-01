@@ -8834,5 +8834,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 189,
+    "date": "2027-01-01",
+    "season": 2019,
+    "categories": [
+      {
+        "name": "500+ Career Home Runs",
+        "difficulty": "easy",
+        "words": [
+          "JIMMIE FOXX",
+          "BARRY BONDS",
+          "TED WILLIAMS",
+          "BABE RUTH"
+        ]
+      },
+      {
+        "name": "250-299 Career Wins (Pitchers)",
+        "difficulty": "medium",
+        "words": [
+          "BOB FELLER",
+          "JUSTIN VERLANDER",
+          "MIKE MUSSINA",
+          "ANDY PETTITTE"
+        ]
+      },
+      {
+        "name": "Won AL or NL MVP",
+        "difficulty": "hard",
+        "words": [
+          "KEVIN MITCHELL",
+          "KEITH HERNANDEZ",
+          "WILLIE MCCOVEY",
+          "HAL NEWHOUSER"
+        ]
+      },
+      {
+        "name": "120+ RBI in 2019",
+        "difficulty": "tricky",
+        "words": [
+          "FREDDIE FREEMAN",
+          "ANTHONY RENDON",
+          "JOSÉ ABREU",
+          "PETE ALONSO"
+        ]
+      }
+    ]
   }
 ]
