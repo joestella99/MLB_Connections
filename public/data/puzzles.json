@@ -8881,5 +8881,52 @@
         ]
       }
     ]
+  },
+  {
+    "id": 190,
+    "date": "2027-01-02",
+    "season": 2015,
+    "categories": [
+      {
+        "name": "1,500+ Career RBI",
+        "difficulty": "easy",
+        "words": [
+          "MIGUEL CABRERA",
+          "KEN GRIFFEY JR.",
+          "REGGIE JACKSON",
+          "ADRIAN BELTRÉ"
+        ]
+      },
+      {
+        "name": "250-299 Career Wins (Pitchers)",
+        "difficulty": "medium",
+        "words": [
+          "TOMMY JOHN",
+          "JACK MORRIS",
+          "JIM PALMER",
+          "GUS WEYHING"
+        ]
+      },
+      {
+        "name": "Won Cy Young Award",
+        "difficulty": "hard",
+        "words": [
+          "DWIGHT GOODEN",
+          "SPARKY LYLE",
+          "GAYLORD PERRY",
+          "R.A. DICKEY"
+        ]
+      },
+      {
+        "name": "All-Star in 2015",
+        "difficulty": "tricky",
+        "words": [
+          "AJ POLLOCK",
+          "MARK MELANCON",
+          "BRAD BOXBERGER",
+          "ZACK BRITTON"
+        ]
+      }
+    ]
   }
 ]

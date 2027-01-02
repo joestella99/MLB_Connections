@@ -8638,5 +8638,53 @@
         ]
       }
     ]
+  },
+  {
+    "id": 181,
+    "date": "2027-01-02",
+    "sport": "nfl",
+    "season": 2023,
+    "categories": [
+      {
+        "name": "20+ Passing TDs in 2023",
+        "difficulty": "easy",
+        "words": [
+          "PATRICK MAHOMES",
+          "LAMAR JACKSON",
+          "JALEN HURTS",
+          "SAM HOWELL"
+        ]
+      },
+      {
+        "name": "1,200+ Receiving Yards in 2023",
+        "difficulty": "medium",
+        "words": [
+          "AMON-RA ST. BROWN",
+          "AMARI COOPER",
+          "BRANDON AIYUK",
+          "CEEDEE LAMB"
+        ]
+      },
+      {
+        "name": "100+ Receptions in 2023",
+        "difficulty": "hard",
+        "words": [
+          "TYREEK HILL",
+          "EVAN ENGRAM",
+          "STEFON DIGGS",
+          "PUKA NACUA"
+        ]
+      },
+      {
+        "name": "15+ Sacks in 2023",
+        "difficulty": "tricky",
+        "words": [
+          "JOSH HINES-ALLEN",
+          "TREY HENDRICKSON",
+          "KHALIL MACK",
+          "DANIELLE HUNTER"
+        ]
+      }
+    ]
   }
 ]
